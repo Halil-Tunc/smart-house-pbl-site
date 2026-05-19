@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ELA and SS Components</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="logo" href="index.html">
+          <span class="logo-icon">⚡</span>
+          <span>Mini Smart House</span>
+        </a>
+        <nav class="top-tabs">
+          <a href="index.html">Home</a>
+          <a href="what-is-stemsos.html">What is STEM SOS?</a>
+          <a href="background-research.html">Background Research</a>
+          <a href="my-pbl-project.html">My PBL Project</a>
+          <a href="ela-ss-components.html">ELA/SS Choices</a>
+          <a href="ela-component.html">ELA Component</a>
+          <a href="ss-component.html">SS Component</a>
+          <a href="digital-presentation-script.html">Script</a>
+          <a href="project-brochure.html">Brochure</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="container hero">
+        <div>
+          <div class="badge">Task 7</div>
+          <h1>ELA and Social Studies Components</h1>
+          <p>
+            This page explains the ELA and Social Studies components chosen for
+            the Mini Smart House Circuit System project. These choices connect
+            the science project to writing, reflection, history, society, and
+            real-world impact.
+          </p>
+        </div>
+
+        <div class="image-card">
+          <img src="assets/model-house-wide.jpg" alt="Mini smart house model" />
+          <p class="image-caption">
+            Our model connects science, writing, and social studies through one
+            project.
+          </p>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="section-intro">
+          <h2>Project Component Summary</h2>
+          <p>
+            The selected components are meant to document the project process
+            and explain the larger importance of household electrical systems.
+          </p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <tr>
+              <th>Math/Science Project Title</th>
+              <td>Designing a Mini “Smart House” Circuit System</td>
+            </tr>
+            <tr>
+              <th>ELA Component</th>
+              <td>Journal</td>
+            </tr>
+            <tr>
+              <th>Social Studies Component</th>
+              <td>How it affected policy and society</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="section-intro">
+          <h2>ELA Component</h2>
+          <p>The ELA component chosen for this project is a journal.</p>
+        </div>
+
+        <article class="card blue">
+          <span class="tag">Selected Component</span>
+          <h3>Journal</h3>
+          <p>
+            We chose a journal for our ELA component because it helps us record
+            our project progress from the beginning to the end. Since this
+            project involves building, testing, measuring, and improving a smart
+            house circuit model, a journal is the best format for explaining
+            what we did, what problems we found, and how we fixed them.
+          </p>
+          <p>
+            The journal also helps us reflect on how our understanding of series
+            and parallel circuits improves throughout the project. Instead of
+            only showing the final product, the journal shows the learning
+            process behind the project.
+          </p>
+        </article>
+      </section>
+
+      <section class="container">
+        <div class="section-intro">
+          <h2>Social Studies Component</h2>
+          <p>
+            The Social Studies component chosen for this project is how the
+            topic affected policy and society.
+          </p>
+        </div>
+
+        <article class="card purple">
+          <span class="tag">Selected Component</span>
+          <h3>How it affected policy and society</h3>
+          <p>
+            We chose “How it affected policy and society” for our Social Studies
+            component because electrical wiring has changed the way people live,
+            work, and stay safe in buildings. Household electrical systems are
+            not only a science topic, but also a social issue because safe
+            wiring affects families, schools, businesses, and communities.
+          </p>
+          <p>
+            This component connects well to our project because parallel
+            circuits help explain why modern buildings use wiring designs that
+            allow lights and devices to work independently. It can also connect
+            to safety rules, building codes, and the way electricity made homes
+            more reliable and useful in everyday life.
+          </p>
+        </article>
+      </section>
+
+      <section class="container">
+        <div class="section-intro">
+          <h2>Teacher Confirmation Email Draft</h2>
+        </div>
+
+        <article class="email-draft">
+          <p>
+            <strong>Subject:</strong> Task 7 ELA and SS Components - Mini Smart
+            House Circuit System
+          </p>
+          <p>Dear Teachers,</p>
+          <p>
+            For our Level II PBL project, our Math/Science project title is
+            <strong>Designing a Mini “Smart House” Circuit System</strong>.
+          </p>
+          <p>
+            For our ELA component, we chose <strong>Journal</strong>. We chose
+            this because it will help us track our project progress, explain the
+            problems we run into, and reflect on how our understanding of
+            circuits improves during the project.
+          </p>
+          <p>
+            For our Social Studies component, we chose
+            <strong>How it affected policy and society</strong>. We chose this
+            because electrical wiring has affected how homes, schools, and
+            buildings are designed for safety and reliability. This connects to
+            our project because parallel circuits help explain why modern
+            household wiring allows lights and devices to work independently.
+          </p>
+          <p>Sincerely,</p>
+          <p>Halil Tunc, Yahir Santos, Luis Turcio, and Ahmed Mansur</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <h3>ELA and Social Studies Components</h3>
+        <p>Mini Smart House Circuit System | STEM SOS PBL</p>
+      </div>
+    </footer>
+
+    <script>
+      const currentPage =
+        window.location.pathname.split("/").pop() || "index.html";
+      document.querySelectorAll(".top-tabs a").forEach((link) => {
+        if (link.getAttribute("href") === currentPage)
+          link.classList.add("active");
+      });
+    </script>
+  </body>
+</html>
